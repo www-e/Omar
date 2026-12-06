@@ -102,9 +102,9 @@ export default function AhmedPage() {
                         من غير ما يتغيّر الإجمالي — <b>572</b> ساعة في <b>26</b> أسبوعًا — واتفكت <b>4</b> بلوكات
                         أسابيع جديدة في اللي بيطلبه أصحاب الشغل: لوحات التبديل والحماية، أجهزة الاختبار والاختبارات
                         الميدانية، أوتوكاد الكهربائي، وتصميم الشمسي على PVsyst. والتبويب التاني <b>«السلّم»</b> هو
-                        اللائحة النهائية: <b>33</b> درجة، وكل مصدر اندرس مرة واحدة بس — <b>60</b> اندرسوا،
-                        <b>102</b> بديل، <b>41</b> اتعاد استخدامهم، <b>25</b> على الرف، و<b>7</b> معزولين —
-                        و<b>10</b> درجات بناء بس، و<b>3</b> تقبات مكتوبة صراحة، ونفس ميزانية الـ <b>572</b> ساعة.
+                        اللائحة النهائية: <b>32</b> درجة، وكل مصدر اندرس مرة واحدة بس — <b>60</b> اندرسوا،
+                        <b>101</b> بديل، <b>32</b> اتعاد استخدامهم، <b>26</b> على الرف، و<b>7</b> معزولين —
+                        و<b>9</b> درجات بناء بس، و<b>3</b> تقبات مكتوبة صراحة، ونفس ميزانية الـ <b>572</b> ساعة.
                         افتح «المكتبة» أو «الأسابيع»
                         وابدأ التأشير — كل علامة تختارها تُحفظ في هذا المتصفح وحده، ولا تُرسل إلى أي مكان.
                     </p>
@@ -118,9 +118,9 @@ export default function AhmedPage() {
                         still <b>572</b> hours over <b>26</b> weeks, and four new week blocks were added for what
                         the ads actually ask for — switchgear and protection, test instruments and site testing,
                         AutoCAD Electrical, and solar PV design on PVsyst. Tab 02, <b>The ladder / السلّم</b>, is
-                        the final list: <b>33</b> rungs where nothing is taught twice — <b>60</b> rows introduced
-                        once, <b>102</b> spares, <b>41</b> tools used again rather than re-learned, <b>25</b> rows
-                        left on the shelf, <b>7</b> quarantined, <b>10</b> build-only rungs and <b>3</b> stated
+                        the final list: <b>32</b> rungs where nothing is taught twice — <b>60</b> rows introduced
+                        once, <b>101</b> spares, <b>32</b> tools used again rather than re-learned, <b>26</b> rows
+                        left on the shelf, <b>7</b> quarantined, <b>9</b> build-only rungs and <b>3</b> stated
                         holes, on the same <b>572</b>-hour budget. Progress is stored in this browser
                         only — nothing is sent anywhere.
                     </p>
