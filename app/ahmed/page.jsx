@@ -17,11 +17,12 @@ import SvgSymbols from '@/components/SvgSymbols';
 
 const HUB_SRC = '/ahmed/index.html';
 
-// The six tabs the hub understands, straight out of its own [data-tab] buttons (build-hub.js emits them).
+// The seven tabs the hub understands, straight out of its own [data-tab] buttons (build-hub.js emits them).
 // A URL like /ahmed#verify is what the start-page banner and any shared link use. Since wave 4 the hub's own
 // landing tab is `verify` (01 · Market verdict / حكم السوق), so an address with no hash lands on the verdict and
-// a hash still has to be honoured rather than folded away.
-const HUB_TABS = ['start', 'roadmap', 'library', 'documents', 'sources', 'verify'];
+// a hash still has to be honoured rather than folded away. Since wave 5 `ladder` (02 · The ladder / السلّم) is
+// the step-by-step final list, and it ships as its own printable file too — see ladder.html in public/ahmed/.
+const HUB_TABS = ['start', 'roadmap', 'library', 'documents', 'sources', 'verify', 'ladder'];
 
 export default function AhmedPage() {
     const frame = useRef(null);
@@ -100,7 +101,11 @@ export default function AhmedPage() {
                         <b>194</b> عليه علامة تحقّق. والحكم ده غيّر التقويم نفسه: <b>41</b> ساعة اتنقلت جواه
                         من غير ما يتغيّر الإجمالي — <b>572</b> ساعة في <b>26</b> أسبوعًا — واتفكت <b>4</b> بلوكات
                         أسابيع جديدة في اللي بيطلبه أصحاب الشغل: لوحات التبديل والحماية، أجهزة الاختبار والاختبارات
-                        الميدانية، أوتوكاد الكهربائي، وتصميم الشمسي على PVsyst. افتح «المكتبة» أو «الأسابيع»
+                        الميدانية، أوتوكاد الكهربائي، وتصميم الشمسي على PVsyst. والتبويب التاني <b>«السلّم»</b> هو
+                        اللائحة النهائية: <b>33</b> درجة، وكل مصدر اندرس مرة واحدة بس — <b>60</b> اندرسوا،
+                        <b>102</b> بديل، <b>41</b> اتعاد استخدامهم، <b>25</b> على الرف، و<b>7</b> معزولين —
+                        و<b>10</b> درجات بناء بس، و<b>3</b> تقبات مكتوبة صراحة، ونفس ميزانية الـ <b>572</b> ساعة.
+                        افتح «المكتبة» أو «الأسابيع»
                         وابدأ التأشير — كل علامة تختارها تُحفظ في هذا المتصفح وحده، ولا تُرسل إلى أي مكان.
                     </p>
                     <p className="ahmed-sub">
@@ -112,7 +117,11 @@ export default function AhmedPage() {
                         changed the calendar: <b>41</b> hours moved inside the same budget, so the totals are
                         still <b>572</b> hours over <b>26</b> weeks, and four new week blocks were added for what
                         the ads actually ask for — switchgear and protection, test instruments and site testing,
-                        AutoCAD Electrical, and solar PV design on PVsyst. Progress is stored in this browser
+                        AutoCAD Electrical, and solar PV design on PVsyst. Tab 02, <b>The ladder / السلّم</b>, is
+                        the final list: <b>33</b> rungs where nothing is taught twice — <b>60</b> rows introduced
+                        once, <b>102</b> spares, <b>41</b> tools used again rather than re-learned, <b>25</b> rows
+                        left on the shelf, <b>7</b> quarantined, <b>10</b> build-only rungs and <b>3</b> stated
+                        holes, on the same <b>572</b>-hour budget. Progress is stored in this browser
                         only — nothing is sent anywhere.
                     </p>
                 </header>
